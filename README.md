@@ -3,7 +3,9 @@ You are developing a school management application that helps administrators man
 
 <h3><bold>Adaptee Objects:</bold></h3>
 • AttendanceSystem - Represents an attendance tracking system that needs to be integrated. It has the <i>markAttendance()</i> method.
+
 • GradingSystem - Represents a grading system that requires integration. It has the <i>recordGrades()</i> method.
+
 • LibrarySystem - Represents a library management system that needs to be integrated. It has the <i>manageBooks()</i> method.
 
 <h3><bold>Target Object:</bold></h3>
@@ -11,5 +13,7 @@ You are developing a school management application that helps administrators man
 
 <h3><bold>Adapter Objects:</bold></h3>
 • AttendanceSystemAdapter - An adapter for integrating the attendance system into the school management application. It adapts the <i>AttendanceSystem</i> to the <i>SchoolManagementApp</i> interface, translating <i>integrateSystem()</i> to <i>markAttendance()</i>.
+
 • GradingSystemAdapter - An adapter for integrating the grading system into the school management application. It adapts the <i>GradingSystem to the <i>SchoolManagementApp</i> interface, translating <i>integrateSystem()</i> to <i>recordGrades()</i>.
+
 • LibrarySystemAdapter - An adapter for integrating the library management system into the school management application. It adapts the <i>LibrarySystem to the <i>SchoolManagementApp</i> interface, translating <i>integrateSystem()</i> to <i>manageBooks()</i>.
