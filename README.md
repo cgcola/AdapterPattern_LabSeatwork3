@@ -4,6 +4,7 @@ You are developing a school management application that helps administrators man
 <h3><bold>Adaptee Objects:</bold></h3>
 • AttendanceSystem - Represents an attendance tracking system that needs to be integrated. It has the <i>markAttendance()</i> method.
 
+
 • GradingSystem - Represents a grading system that requires integration. It has the <i>recordGrades()</i> method.
 
 • LibrarySystem - Represents a library management system that needs to be integrated. It has the <i>manageBooks()</i> method.
