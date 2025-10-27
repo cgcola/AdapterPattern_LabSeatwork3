@@ -1,14 +1,14 @@
 package adapterPattern;
 
-public class AttendancecSystemAdapter implements SchoolManagementApp {
+public class AttendanceSystemAdapter implements SchoolManagementApp {
     private AttendanceSystem attendanceSystem;
 
-    public AttendancecSystemAdapter(AttendanceSystem attendanceSystem) {
+    public AttendanceSystemAdapter(AttendanceSystem attendanceSystem) {
         this.attendanceSystem = attendanceSystem;
     }
 
     @Override
     public String integrateSystem(){
-        return gradingSystem.recordGrades();
+        return attendanceSystem.markAttendance();
     }
 }

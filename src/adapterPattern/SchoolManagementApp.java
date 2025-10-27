@@ -1,4 +1,5 @@
 package adapterPattern;
 
-public class SchoolManagementApp {
+public interface SchoolManagementApp {
+    String integrateSystem();
 }
